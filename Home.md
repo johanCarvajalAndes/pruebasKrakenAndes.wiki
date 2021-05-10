@@ -13,7 +13,8 @@ Fuente: [thesoftwaredesignlab - Kraken Mobile](https://thesoftwaredesignlab.gith
 * Incorpora analizador de lenguaje ordinario Gherkin. 
 * Permite la ejecución paralela de casos de prueba.
 * Distribuido atreves de una gema de Ruby. 
-* Incorpora librerías de Selenium ampliamente usado en testing automatizado. 
+* Incorpora librerías de Selenium ampliamente usado en testing automatizado.
+* Permite interactuar tanto en aplicativos web como en dispositivos Android. 
 
 ## Contras:
 * Poco soporte en caso de errores.
