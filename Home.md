@@ -16,7 +16,8 @@ Fuente: [thesoftwaredesignlab - Kraken Mobile](https://thesoftwaredesignlab.gith
 * Incorpora librerías de Selenium ampliamente usado en testing automatizado. 
 
 ## Contras:
-* Poco soporte en caso de errores. 
+* Poco soporte en caso de errores.
+* Es difícil su instalación. 
 * Poca documentación.
 * Se encuentra en fase experimental.
 * Los errores en tiempo de ejecución son poco trazables.
